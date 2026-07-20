@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centre Catholique d'Étude Biblique</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+📖 Étude Biblique Catholique
+</div>
+
+<nav>
+<ul>
+<li><a href="#accueil">Accueil</a></li>
+<li><a href="#apropos">À propos</a></li>
+<li><a href="#cours">Cours</a></li>
+<li><a href="#ressources">Ressources</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<section class="hero" id="accueil">
+<div class="overlay">
+
+<h1>Grandir dans la Foi par la Parole de Dieu</h1>
+
+<p>
+Bienvenue sur notre plateforme catholique d'étude biblique.
+Découvrez la Bible, le Catéchisme et les enseignements de l'Église.
+</p>
+
+<a href="#cours" class="btn">
+Commencer l'étude
+</a>
+
+</div>
+</section>
+
+<section id="apropos" class="section">
+<div class="container">
+
+<h2>Notre Mission</h2>
+
+<p class="center">
+Aider les chrétiens à approfondir leur connaissance des Saintes Écritures,
+renforcer leur foi et vivre pleinement l'Évangile au quotidien.
+</p>
+
+</div>
+</section>
+
+<section id="cours" class="section bg-light">
+
+<div class="container">
+
+<h2>Nos Formations</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Ancien Testament</h3>
+<p>
+Étude des livres historiques, prophétiques et sapientiaux.
+</p>
+</div>
+
+<div class="card">
+<h3>Nouveau Testament</h3>
+<p>
+Les Évangiles, les Actes des Apôtres et les Lettres.
+</p>
+</div>
+
+<div class="card">
+<h3>Catéchisme</h3>
+<p>
+Approfondissement de la doctrine catholique.
+</p>
+</div>
+
+<div class="card">
+<h3>Liturgie</h3>
+<p>
+Comprendre la messe et les sacrements.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="ressources" class="section">
+
+<div class="container">
+
+<h2>Ressources Bibliques</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>📖 Bible du Jour</h3>
+<p>Lecture quotidienne de la Parole de Dieu.</p>
+</div>
+
+<div class="card">
+<h3>🎥 Vidéos</h3>
+<p>Enseignements et conférences chrétiennes.</p>
+</div>
+
+<div class="card">
+<h3>📄 PDF</h3>
+<p>Documents et guides de formation.</p>
+</div>
+
+<div class="card">
+<h3>❓ Quiz Bibliques</h3>
+<p>Testez vos connaissances bibliques.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section temoignages">
+
+<div class="container">
+
+<h2>Témoignages</h2>
+
+<div class="grid">
+
+<div class="card">
+<p>
+"Cette plateforme m'aide à comprendre la Bible chaque jour."
+</p>
+<strong>Marie</strong>
+</div>
+
+<div class="card">
+<p>
+"Les enseignements sont simples et très enrichissants."
+</p>
+<strong>Jean</strong>
+</div>
+
+<div class="card">
+<p>
+"Une excellente ressource pour les catholiques."
+</p>
+<strong>Paul</strong>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="section bg-light">
+
+<div class="container">
+
+<h2>Contact</h2>
+
+<form>
+
+<input type="text" placeholder="Nom complet">
+
+<input type="email" placeholder="Adresse Email">
+
+<textarea rows="6" placeholder="Votre message"></textarea>
+
+<button type="submit">
+Envoyer le message
+</button>
+
+</form>
+
+<div class="coordonnees">
+
+<h3>Nos Coordonnées</h3>
+
+<p><strong>Téléphone :</strong> 06217087</p>
+
+<p><strong>Email :</strong> maickeolanga@gmail.com</p>
+
+<p><strong>Adresse :</strong> Haut de Gué-Gué, Libreville, Gabon</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 Centre Catholique d'Étude Biblique - Tous droits réservés
+</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#333;
+line-height:1.7;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+background:#0d3b66;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+color:#fff;
+font-size:24px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#f4a261;
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1504052434569-70ad5836ab65") center center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.overlay{
+background:rgba(0,0,0,0.65);
+padding:50px;
+border-radius:15px;
+max-width:800px;
+}
+
+.hero h1{
+font-size:55px;
+color:white;
+margin-bottom:20px;
+}
+
+.hero p{
+color:white;
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#f4a261;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+.btn:hover{
+background:#e8903d;
+}
+
+.section{
+padding:90px 0;
+}
+
+.bg-light{
+background:#f7f7f7;
+}
+
+h2{
+text-align:center;
+color:#0d3b66;
+font-size:36px;
+margin-bottom:40px;
+}
+
+.center{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#0d3b66;
+margin-bottom:15px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+button{
+background:#0d3b66;
+color:white;
+padding:15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+font-weight:600;
+}
+
+button:hover{
+background:#19508a;
+}
+
+.coordonnees{
+margin-top:40px;
+text-align:center;
+}
+
+.coordonnees h3{
+margin-bottom:15px;
+color:#0d3b66;
+}
+
+footer{
+background:#0d3b66;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:15px;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+h2{
+font-size:28px;
+}
+
+}
